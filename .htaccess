@@ -1,0 +1,59 @@
+# BEGIN Turn ETags Off
+<ifModule mod_headers.c>
+  Header unset ETag
+</ifModule>
+FileETag None
+# END Turn ETags Off
+Options +FollowSymlinks
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine on
+RewriteCond %{SERVER_PORT} 80 
+#RewriteCond %{HTTP_HOST} !^www\.
+
+RewriteRule ^master/(.*)/viewpending_order.htm pages/master/viewpending_order.php?id=$1 [L,QSA]
+RewriteRule ^master/(.*)/viewactive_order.htm pages/master/viewactive_order.php?id=$1 [L,QSA]
+RewriteRule ^master/(.*)/viewassigned_order.htm pages/master/viewassigned_order.php?id=$1 [L,QSA]
+RewriteRule ^master/(.*)/viewcancelled_trip.htm pages/master/viewcancelled_trip.php?id=$1 [L,QSA]
+RewriteRule ^master/(.*)/viewwork.htm pages/master/viewwork.php?id=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/viewcustomer.htm pages/master/viewcustomer.php?id=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/editsubuser.htm pages/master/addsubuser.php?banid=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/editmasteradmin.htm pages/master/addmasteradmin.php?banid=$1 [L,QSA]
+
+
+RewriteRule ^master/(.*)/edithelp.htm pages/master/addhelp.php?banid=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/editsetting.htm pages/master/addsetting.php?banid=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/editproduct.htm pages/master/addproduct.php?banid=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/editcustomer.htm pages/master/addcustomer.php?banid=$1 [L,QSA]
+
+RewriteRule ^master/(.*)/editstaff.htm pages/master/addstaff.php?banid=$1 [L,QSA]
+
+
+RewriteRule ^master/(.*)/editparticulars.htm pages/master/addparticulars.php?banid=$1 [L,QSA]
+
+
+
+RewriteRule ^master/(.*)/settings.htm pages/master/settings.php?banid=$1 [L,QSA]
+
+
+
+RewriteRule ^master/(.*).htm pages/master/$1.php [L,QSA]
+
+RewriteRule ^master/sattendance.php$ pages/master/sattendance.php [L,QSA]
+
+
+RewriteRule ^(.*)\.htm $1.php [L,QSA]
+
+
+
+
+RewriteCond %{THE_REQUEST} !^POST
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+

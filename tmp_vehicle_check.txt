@@ -1,0 +1,5 @@
+Table: vehicle_master
+id | int(11) | NO | PRI |  | auto_increment
+vehicle_name | varchar(100) | NO |  |  | 
+vehicle_number | varchar(50) | NO |  |  | 
+created_by | int(11) | NO |  |  | 

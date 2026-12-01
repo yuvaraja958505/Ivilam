@@ -1,0 +1,49 @@
+Table: incomeexpense
+id | int(11) | NO | PRI |  | auto_increment
+transaction_date | date | NO | MUL |  | 
+transaction_type | enum('income','expense') | NO | MUL |  | 
+transaction_mode | enum('cash','card','upi') | NO |  |  | 
+customer_name | varchar(255) | YES | MUL |  | 
+customer_phone | varchar(20) | YES | MUL |  | 
+description | text | YES |  |  | 
+amount | decimal(12,2) | NO |  |  | 
+created_by | int(11) | NO | MUL |  | 
+created_at | timestamp | YES |  | current_timestamp() | 
+createdbyname | varchar(255) | YES | MUL |  | 
+work_status | enum('pending','completed','pending to be stored') | NO |  | pending | 
+category_id | int(11) | YES | MUL |  | 
+renewal_date | date | YES | MUL |  | 
+work_status_id | int(11) | YES | MUL |  | 
+is_hidden | tinyint(1) | YES |  | 0 | 
+
+Table: income
+id | int(11) | NO | PRI |  | auto_increment
+usertype | varchar(122) | YES |  |  | 
+userid | varchar(122) | YES |  |  | 
+particular | varchar(122) | YES |  |  | 
+point | varchar(122) | YES |  |  | 
+app_status | varchar(122) | YES |  |  | 
+income_date | varchar(122) | YES |  |  | 
+amount | varchar(122) | YES |  |  | 
+date | datetime | NO |  | current_timestamp() | 
+
+Table: expense
+id | int(11) | NO | PRI |  | auto_increment
+usertype | varchar(122) | YES |  |  | 
+userid | varchar(122) | YES |  |  | 
+particular | varchar(122) | YES |  |  | 
+expense_date | varchar(122) | YES |  |  | 
+amount | varchar(122) | YES |  |  | 
+date | datetime | NO |  | current_timestamp() | 
+
+Table: chit_master
+id | int(11) | NO | PRI |  | auto_increment
+chit_name | varchar(255) | YES |  |  | 
+chit_amount | decimal(12,2) | NO |  |  | 
+no_of_members | int(11) | NO |  |  | 
+no_of_months | int(11) | NO |  |  | 
+start_month | date | NO |  |  | 
+end_month | date | NO |  |  | 
+created_by | int(11) | NO |  |  | 
+created_at | timestamp | YES |  | current_timestamp() | 
+

@@ -1,0 +1,6 @@
+Table: particulars
+id | int(11) | NO | PRI |  | auto_increment
+masterid | varchar(122) | YES |  |  | 
+particular | text | YES |  |  | 
+points | varchar(122) | YES |  |  | 
+status | int(11) | YES |  |  | 

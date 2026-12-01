@@ -1,0 +1,20 @@
+Table: category
+id | int(11) | NO | PRI |  | auto_increment
+name | varchar(255) | NO |  |  | 
+description | text | YES |  |  | 
+is_active | tinyint(1) | YES |  | 1 | 
+created_by | int(11) | NO |  |  | 
+role | varchar(50) | NO |  |  | 
+created_at | datetime | YES |  | current_timestamp() | 
+
+Sample Category Data:
+{"id":1,"name":"Office 1","description":"Esevai","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-04 13:21:07"}
+{"id":2,"name":"Ivilam website","description":"Ivilam, Travel, software","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-04 13:21:26"}
+{"id":3,"name":"Home","description":"Personal Use for home vinoth","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:48:26"}
+{"id":4,"name":"Transport","description":"4055(tanfinet), 826(Tactv), 1068(EDM\/BSNL CNR), (Bsnl Ooty)","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:49:59"}
+{"id":5,"name":"Chit","description":"","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:51:08"}
+{"id":6,"name":"Food","description":"Raji.Vinoth expenses","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:51:32"}
+{"id":7,"name":"Loan and Debt","description":"","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:52:23"}
+{"id":8,"name":"Raji","description":"","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:53:22"}
+{"id":9,"name":"Vinoth","description":"","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-05 16:53:32"}
+{"id":10,"name":"others","description":"hand loan transfer","is_active":1,"created_by":3,"role":"admin","created_at":"2025-06-13 17:35:52"}

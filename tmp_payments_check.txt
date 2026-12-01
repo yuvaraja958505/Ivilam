@@ -1,0 +1,17 @@
+Table: chit_payments
+id | int(11) | NO | PRI |  | auto_increment
+chit_id | int(11) | YES | MUL |  | 
+month_id | int(11) | YES |  |  | 
+member_id | int(11) | YES | MUL |  | 
+month_year | date | YES |  |  | 
+amount | decimal(10,2) | YES |  |  | 
+payment_date | date | YES |  |  | 
+created_at | timestamp | YES |  | current_timestamp() | 
+updated_at | date | NO |  |  | 
+
+Sample Data:
+{"id":22,"chit_id":23,"month_id":null,"member_id":32,"month_year":"2025-08-01","amount":"1000.00","payment_date":null,"created_at":"2025-07-28 12:04:36","updated_at":"2025-07-28"}
+{"id":23,"chit_id":23,"month_id":143,"member_id":32,"month_year":"2025-08-01","amount":"2000.00","payment_date":null,"created_at":"2025-07-28 12:37:49","updated_at":"2025-11-23"}
+{"id":24,"chit_id":23,"month_id":144,"member_id":33,"month_year":"2025-09-01","amount":"25000.00","payment_date":null,"created_at":"2025-07-28 12:39:19","updated_at":"2025-07-29"}
+{"id":25,"chit_id":24,"month_id":166,"member_id":34,"month_year":"2025-09-01","amount":"1000.00","payment_date":null,"created_at":"2025-07-28 14:45:00","updated_at":"2026-02-10"}
+{"id":26,"chit_id":24,"month_id":166,"member_id":35,"month_year":"2025-09-01","amount":"1000.00","payment_date":null,"created_at":"2025-07-28 14:45:52","updated_at":"2026-02-07"}

@@ -1,0 +1,18 @@
+Table: users
+id | int(11) | NO | PRI |  | auto_increment
+name | varchar(255) | YES |  |  | 
+type | varchar(122) | YES |  |  | 
+typeid | int(11) | YES |  |  | 
+val1 | varchar(100) | YES |  |  | 
+val2 | varchar(100) | YES |  |  | 
+val3 | int(11) | NO |  | 0 | 
+emailid | varchar(122) | YES |  |  | 
+mobileno | varchar(122) | YES |  |  | 
+skypeid | text | YES |  |  | 
+orgpassword | varchar(122) | YES |  |  | 
+per_km_charge | varchar(122) | YES |  |  | 
+status | int(11) | YES |  |  | 
+ip | text | YES |  |  | 
+date | datetime | YES |  | current_timestamp() | 
+reset_token | varchar(64) | YES |  |  | 
+terms_accepted | tinyint(1) | YES |  | 0 | 

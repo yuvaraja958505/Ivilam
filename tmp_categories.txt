@@ -1,0 +1,20 @@
+Categories:
+{"id":1,"name":"Office 1"}
+{"id":2,"name":"Ivilam website"}
+{"id":3,"name":"Home"}
+{"id":4,"name":"Transport"}
+{"id":5,"name":"Chit"}
+{"id":6,"name":"Food"}
+{"id":7,"name":"Loan and Debt"}
+{"id":8,"name":"Raji"}
+{"id":9,"name":"Vinoth"}
+{"id":10,"name":"others"}
+{"id":11,"name":"Out Work check"}
+{"id":12,"name":"TC"}
+{"id":13,"name":"Nainika"}
+{"id":14,"name":"Ganapathi"}
+{"id":15,"name":"office"}
+{"id":16,"name":"daily collection"}
+{"id":17,"name":"Office2"}
+{"id":18,"name":"Raji home"}
+{"id":19,"name":"Babu"}

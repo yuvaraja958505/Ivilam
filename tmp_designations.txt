@@ -1,0 +1,3 @@
+Designations:
+{"id":1,"code":"HR","name":"Human Resources","description":"Description","is_active":0}
+{"id":2,"code":"ENG","name":"Engineer","description":"Engineer","is_active":1}

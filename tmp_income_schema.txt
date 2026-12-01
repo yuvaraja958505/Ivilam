@@ -1,0 +1,10 @@
+Table: income
+id | int(11) | NO | PRI |  | auto_increment
+usertype | varchar(122) | YES |  |  | 
+userid | varchar(122) | YES |  |  | 
+particular | varchar(122) | YES |  |  | 
+point | varchar(122) | YES |  |  | 
+app_status | varchar(122) | YES |  |  | 
+income_date | varchar(122) | YES |  |  | 
+amount | varchar(122) | YES |  |  | 
+date | datetime | NO |  | current_timestamp() | 

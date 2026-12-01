@@ -1,0 +1,4 @@
+Chit Master Records:
+{"id":23,"chit_name":null,"chit_amount":"2500000.00"}
+{"id":24,"chit_name":"jun saveing","chit_amount":"130000.00"}
+{"id":25,"chit_name":"monthly saveing","chit_amount":"10000.00"}
